@@ -15,20 +15,20 @@ const ROUND_1_CLOSE = new Date("2026-11-01T04:59:00Z").getTime();
 const ROUND_1_GRACE_END = new Date("2026-11-02T05:59:59Z").getTime();
 // Sep 1, 2026 10:00 AM CDT (UTC−5)
 const ROUND_1_THEME = new Date("2026-09-01T15:00:00Z").getTime();
-// Jan 16, 2027 11:59 PM CST (UTC−6)
-const ROUND_2_CLOSE = new Date("2027-01-16T05:59:59Z").getTime();
+// Jan 23, 2027 11:59 PM CST (UTC−6)
+const ROUND_2_CLOSE = new Date("2027-01-23T05:59:59Z").getTime();
 // Nov 15, 2026 10:00 AM CDT (UTC−5)
 const ROUND_2_THEME = new Date("2026-11-15T15:00:00Z").getTime();
-// Apr 3, 2027 11:59 PM CDT (UTC−5)
-const ROUND_3_CLOSE = new Date("2027-04-03T04:59:59Z").getTime();
-// Feb 1, 2027 10:00 AM CDT (UTC−5)
-const ROUND_3_THEME = new Date("2027-02-01T15:00:00Z").getTime();
+// Apr 10, 2027 11:59 PM CDT (UTC−5)
+const ROUND_3_CLOSE = new Date("2027-04-10T04:59:59Z").getTime();
+// Feb 8, 2027 10:00 AM CST (UTC−6)
+const ROUND_3_THEME = new Date("2027-02-08T16:00:00Z").getTime();
 // Nov 8, 2026 10:00 PM CST (UTC−6)
 const ROUND_1_RESULTS = new Date("2026-11-09T04:00:00Z").getTime();
-// Jan 24, 2027 12:00 PM CST (UTC−6)
-const ROUND_2_RESULTS = new Date("2027-01-24T18:00:00Z").getTime();
-// Apr 11, 2027 12:00 PM CDT (UTC−5)
-const ROUND_3_RESULTS = new Date("2027-04-11T17:00:00Z").getTime();
+// Jan 31, 2027 12:00 PM CST (UTC−6)
+const ROUND_2_RESULTS = new Date("2027-01-31T18:00:00Z").getTime();
+// Apr 18, 2027 12:00 PM CDT (UTC−5)
+const ROUND_3_RESULTS = new Date("2027-04-18T17:00:00Z").getTime();
 const GRACE_PERIOD_MS = 24 * 60 * 60 * 1000;
 
 function calcTime(diff) {
@@ -105,7 +105,7 @@ function getCountdownState() {
             phase: "round-2",
             label: "Countdown to",
             headline: "Round 2 End",
-            dateLabel: "Jan 16 2027",
+            dateLabel: "Jan 23 2027",
             timeLabel: "11:59 PM CST",
             target: ROUND_2_CLOSE,
         },
@@ -113,7 +113,7 @@ function getCountdownState() {
             phase: "round-2-grace",
             label: "Countdown to",
             headline: "Grace Period End",
-            dateLabel: "Jan 17 2027",
+            dateLabel: "Jan 24 2027",
             timeLabel: "11:59 PM CST",
             target: ROUND_2_CLOSE + GRACE_PERIOD_MS,
         },
@@ -121,7 +121,7 @@ function getCountdownState() {
             phase: "round-2-results",
             label: "Countdown to",
             headline: "Round 2 Results",
-            dateLabel: "Jan 24 2027",
+            dateLabel: "Jan 31 2027",
             timeLabel: "12:00 PM CST",
             target: ROUND_2_RESULTS,
         },
@@ -129,15 +129,15 @@ function getCountdownState() {
             phase: "round-3-theme",
             label: "Countdown to",
             headline: "Round 3 Theme Announcement",
-            dateLabel: "Feb 1 2027",
-            timeLabel: "10:00 AM CDT",
+            dateLabel: "Feb 8 2027",
+            timeLabel: "10:00 AM CST",
             target: ROUND_3_THEME,
         },
         {
             phase: "round-3",
             label: "Countdown to",
             headline: "Round 3 End",
-            dateLabel: "Apr 3 2027",
+            dateLabel: "Apr 10 2027",
             timeLabel: "11:59 PM CDT",
             target: ROUND_3_CLOSE,
         },
@@ -145,7 +145,7 @@ function getCountdownState() {
             phase: "round-3-grace",
             label: "Countdown to",
             headline: "Grace Period End",
-            dateLabel: "Apr 4 2027",
+            dateLabel: "Apr 11 2027",
             timeLabel: "11:59 PM CDT",
             target: ROUND_3_CLOSE + GRACE_PERIOD_MS,
         },
@@ -153,7 +153,7 @@ function getCountdownState() {
             phase: "round-3-results",
             label: "Countdown to",
             headline: "Round 3 Results",
-            dateLabel: "Apr 11 2027",
+            dateLabel: "Apr 18 2027",
             timeLabel: "12:00 PM CDT",
             target: ROUND_3_RESULTS,
         },

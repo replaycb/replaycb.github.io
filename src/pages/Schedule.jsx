@@ -13,15 +13,15 @@ const rounds = [
     },
     {
         round: "Round 2",
-        submission: "Nov 15 – Jan 16",
-        judging: "Jan 16 – Jan 23",
-        results: "Jan 24",
+        submission: "Nov 15 – Jan 23",
+        judging: "Jan 23 – Jan 30",
+        results: "Jan 31",
     },
     {
         round: "Round 3",
-        submission: "Feb 1 – April 3",
-        judging: "April 3 – April 10",
-        results: "April 11",
+        submission: "Feb 8 – April 10",
+        judging: "April 10 – April 17",
+        results: "April 18",
     },
 ];
 
